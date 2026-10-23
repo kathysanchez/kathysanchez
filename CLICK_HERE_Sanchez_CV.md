@@ -20,7 +20,8 @@ Researcher and data analyst in think tanks, specializing in streamlining data pr
 - Frédéric Bastiat Fellow, Mercatus Center at George Mason University, 2022 
 - Don Lavoie Fellow, Mercatus Center at George Mason University, 2020 
 
-#### Research & Reports
+#### Research, Reports & Briefs
+- [Combating Malicious Attacks on Communications Infrastructure: Lessons From Maryland’s New Law](https://freestatefoundation.org/perspectives-from-fsf-scholars/), 2026
 - [Women's Justice: By the Numbers](https://counciloncj.org/womens-justice-by-the-numbers/), 2024 
 - [How Sunrise Reviews Help Keep Regulation Focused on Health and Safety](https://www.clearhq.org/news/clear-resource-brief-how-sunrise-reviews-help-keep-regulation-focused-on-health-and-safety), 2022 
 - [Too Many Licenses? Government Sunrise Reviews Cast Doubt on Barriers to Work](https://ij.org/report/too-many-licenses/), 2022 
@@ -28,6 +29,12 @@ Researcher and data analyst in think tanks, specializing in streamlining data pr
 - [Barriers to Braiding: Illinois Analysis](https://ij.org/wp-content/uploads/2019/11/Barriers-to-Braiding-Supplement-Illinois.pdf), 2019 
 
 #### Blog Posts
+- [Nationwide, 29% of Your Wireless Bill Composed of Taxes – 32% for Marylanders](https://freestatefoundation.blogspot.com/2026/10/nationwide-29-of-your-wireless-bill.html), 2026 
+- [Maryland’s Misguided Digital Ad Tax: The Fight Continues in Trial Court](https://freestatefoundation.blogspot.com/2026/09/marylands-misguided-digital-ad-tax.html), 2026 
+- [Congressional Reform Is More Urgent Than Ever as the USF Tax Rate Shoots to 42%](https://freestatefoundation.blogspot.com/2026/09/congressional-reform-is-more-urgent.html), 2026 
+- [Maryland’s Digital Ad Tax Struck Down: The Fight Is Likely to Continue](https://freestatefoundation.blogspot.com/2026/08/marylands-digital-ad-tax-struck-down.html), 2026 
+- [FCC to Improve USF Management but Still Congressional Reform Is Needed](https://freestatefoundation.blogspot.com/2026/08/fcc-to-improve-usf-management-but-still.html), 2026 
+- [Maryland Ranks Bad for Business: Even This Left-Leaning Study Can’t Save It](https://freestatefoundation.blogspot.com/2026/07/maryland-ranks-bad-for-business-even.html), 2026 
 - [FCC Allows Broadband to Substitute Router Parts Amid AI-Driven Shortages](https://freestatefoundation.blogspot.com/2026/06/fcc-allows-broadband-to-substitute.html), 2026 
 - [Maryland Has a Long Way to Go on Taxes](https://freestatefoundation.blogspot.com/2026/05/maryland-has-long-way-to-go-on-taxes.html), 2026 
 - [Maryland Doesn't Need to Stop Dynamic Pricing](https://freestatefoundation.blogspot.com/2026/05/maryland-doesnt-need-to-stop-dynamic.html), 2026 
