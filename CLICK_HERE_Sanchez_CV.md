@@ -21,7 +21,8 @@ Researcher and data analyst in think tanks, specializing in streamlining data pr
 - Don Lavoie Fellow, Mercatus Center at George Mason University, 2020 
 
 #### Research, Reports & Briefs
-- [Combating Malicious Attacks on Communications Infrastructure: Lessons From Maryland’s New Law](https://freestatefoundation.org/perspectives-from-fsf-scholars/), 2026
+- [Congress Needs to Rethink the Entire USF Program as the Tax Rate Approaches 50%](https://freestatefoundation.org/wp-content/uploads/2026/12/Congress-Needs-to-Rethink-the-Entire-USF-Program-as-the-Tax-Rate-Approaches-50-120826.pdf), 2026
+- [Combating Malicious Attacks on Communications Infrastructure: Lessons From Maryland’s New Law](https://freestatefoundation.org/wp-content/uploads/2026/10/Combating-Malicious-Attacks-on-Communications-Infrastructure-Lessons-From-Marylands-New-Law-102626.pdf), 2026
 - [Women's Justice: By the Numbers](https://counciloncj.org/womens-justice-by-the-numbers/), 2024 
 - [How Sunrise Reviews Help Keep Regulation Focused on Health and Safety](https://www.clearhq.org/news/clear-resource-brief-how-sunrise-reviews-help-keep-regulation-focused-on-health-and-safety), 2022 
 - [Too Many Licenses? Government Sunrise Reviews Cast Doubt on Barriers to Work](https://ij.org/report/too-many-licenses/), 2022 
