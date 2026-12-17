@@ -1,6 +1,6 @@
 ## Kathy Sanchez
 
-Researcher and data analyst in think tanks, specializing in streamlining data processes and translating complex criminal justice and economic insights into clear, actionable language. 
+Researcher and data analyst in think tanks, specializing in streamlining data processes and translating insights into clear, actionable language. 
 
 #### Education
 - Master of Public Policy, University of Massachusetts Dartmouth, 2022
@@ -21,6 +21,7 @@ Researcher and data analyst in think tanks, specializing in streamlining data pr
 - Don Lavoie Fellow, Mercatus Center at George Mason University, 2020 
 
 #### Research, Reports & Briefs
+- [NTIA’s Newest Data Track With Expanding Broadband Access and Falling Prices](https://freestatefoundation.org/wp-content/uploads/2026/12/NTIAs-Newest-Data-Track-With-Expanding-Broadband-Access-and-Falling-Prices-121526.pdf), 2026
 - [Congress Needs to Rethink the Entire USF Program as the Tax Rate Approaches 50%](https://freestatefoundation.org/wp-content/uploads/2026/12/Congress-Needs-to-Rethink-the-Entire-USF-Program-as-the-Tax-Rate-Approaches-50-120826.pdf), 2026
 - [Combating Malicious Attacks on Communications Infrastructure: Lessons From Maryland’s New Law](https://freestatefoundation.org/wp-content/uploads/2026/10/Combating-Malicious-Attacks-on-Communications-Infrastructure-Lessons-From-Marylands-New-Law-102626.pdf), 2026
 - [Women's Justice: By the Numbers](https://counciloncj.org/womens-justice-by-the-numbers/), 2024 
